@@ -21,3 +21,29 @@ htmlcov/
 # IDE
 .vscode/
 .idea/
+
+# PyInstaller build artifacts
+/build/
+/dist/
+*.spec
+
+# AppImage build artifacts
+/AppDir/
+/appimagetool
+*.AppImage
+*.AppImage.zsync
+
+# Distribution archives
+*.tar.gz
+*.zip
+
+# Python packaging artifacts
+*.egg-info/
+*.egg
+/wheels/
+/pip-wheel-metadata/
+
+# Test and coverage artifacts
+.coverage*
+.pytest_cache/
+htmlcov/
