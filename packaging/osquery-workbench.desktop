@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=osquery Workbench
+GenericName=System Query Tool
+Comment=Browse and query osquery tables
+Exec=AppRun
+Icon=osquery-workbench
+Terminal=false
+Categories=System;Utility;Development;
+StartupNotify=true
