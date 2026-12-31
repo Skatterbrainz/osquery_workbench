@@ -79,9 +79,8 @@ class MainWindow(QMainWindow):
         self.history_file = app_data / "query_history.json"
         self.query_history = []
 
-        # Saved queries directory
-        project_root = Path(__file__).resolve().parents[3]
-        self.saved_queries_dir = project_root / "queries"
+        # Saved queries directory (writable per-user application data)
+        self.saved_queries_dir = app_data / "queries"
         self.saved_queries_dir.mkdir(parents=True, exist_ok=True)
 
         self.status_bar = QStatusBar()
